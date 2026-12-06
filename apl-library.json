@@ -1,0 +1,20 @@
+{
+  "name": "castellan",
+  "package": "castellan",
+  "version": "1.0.0",
+  "title": "مكتبة castellan — مكتبة castellan للغة APL للغة APL",
+  "description": "مكتبة castellan للغة APL. كلمات عربية للغة APL تلف حزمة castellan.",
+  "entry": "castellan_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "castellan"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "castellan"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-castellan"
+}
